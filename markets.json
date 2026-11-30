@@ -1039,6 +1039,8 @@
   {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2030", "source": "kalshi", "id": "KXPNP-32-30JAN01"},
   {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2035", "source": "kalshi", "id": "KXPNP-32-35JAN01"},
   {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2027", "source": "kalshi", "id": "KXPNP-32-27JAN01"},
-  {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2040", "source": "kalshi", "id": "KXPNP-32-40JAN01"}
-
+  {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2040", "source": "kalshi", "id": "KXPNP-32-40JAN01"},
+  {"manifold": "new-zealand-vs-india", "answer": "Draw/Tie", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-TIE"},
+  {"manifold": "new-zealand-vs-india", "answer": "New Zealand", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-NZ"},
+  {"manifold": "new-zealand-vs-india", "answer": "India", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-IND"}
 ]
