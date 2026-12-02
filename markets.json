@@ -1045,5 +1045,16 @@
   {"manifold": "new-zealand-vs-india", "answer": "India", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-IND"},
   {"manifold": "how-many-days-will-the-government-b", "answer": "At least 1 day", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G1"},
   {"manifold": "how-many-days-will-the-government-b", "answer": "At least 4 days", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G4"},
-  {"manifold": "how-many-days-will-the-government-b", "answer": "At least 10 days", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G10"}
+  {"manifold": "how-many-days-will-the-government-b", "answer": "At least 10 days", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G10"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Harvey C. Jones", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-HJON"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Stephen C. Neal", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-SNEA"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Suzanne Nora Johnson", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-SJOH"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Dawn Hudson", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-DHUD"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Melissa B. Lora", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-MLOR"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Tench Coxe", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-TCOX"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "A. Brooke Seawell", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-ASEA"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Aarti Shah", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-ASHA"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Mark A. Stevens", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-MSTE"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "John O. Dabiri", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-JDAB"},
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Jensen Huang", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-JHUA"}
 ]
