@@ -1063,5 +1063,13 @@
   {"manifold": "jensen-out-as-nvidia-ceo", "answer": "In 2026", "source": "kalshi", "id": "KXJENSENOUT-26"},
   {"manifold": "will-jensen-huang-visit-the-white-h", "answer": "Before Apr 1, 2027", "source": "kalshi", "id": "KXHUANGWHVISIT-26NOV11-27APR01"},
   {"manifold": "will-jensen-huang-visit-the-white-h", "answer": "Before Feb 1, 2027", "source": "kalshi", "id": "KXHUANGWHVISIT-26NOV11-27FEB01"},
-  {"manifold": "will-jensen-huang-visit-the-white-h", "answer": "Before Jan 1, 2027", "source": "kalshi", "id": "KXHUANGWHVISIT-26NOV11-JAN01"}
+  {"manifold": "will-jensen-huang-visit-the-white-h", "answer": "Before Jan 1, 2027", "source": "kalshi", "id": "KXHUANGWHVISIT-26NOV11-JAN01"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $65,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-6500000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $67,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-6750000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $70,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7000000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $72,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7250000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $75,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7500000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $77,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7750000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $80,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-8000000"},
+  {"manifold": "how-high-will-btc-get-in-december", "answer": "Above $82,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-8250000"}
 ]
