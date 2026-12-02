@@ -1056,5 +1056,9 @@
   {"manifold": "who-will-leave-nvidias-board-before", "answer": "Aarti Shah", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-ASHA"},
   {"manifold": "who-will-leave-nvidias-board-before", "answer": "Mark A. Stevens", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-MSTE"},
   {"manifold": "who-will-leave-nvidias-board-before", "answer": "John O. Dabiri", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-JDAB"},
-  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Jensen Huang", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-JHUA"}
+  {"manifold": "who-will-leave-nvidias-board-before", "answer": "Jensen Huang", "source": "kalshi", "id": "KXBOARDNVDA-01JAN27-JHUA"},
+  {"manifold": "jensen-out-as-nvidia-ceo", "answer": "Before Jan 1, 2028", "source": "kalshi", "id": "KXJENSENOUT-26-01JAN28"},
+  {"manifold": "jensen-out-as-nvidia-ceo", "answer": "Before Jul 1, 2027", "source": "kalshi", "id": "KXJENSENOUT-26-01JUL27"},
+  {"manifold": "jensen-out-as-nvidia-ceo", "answer": "Before Mar 1, 2027", "source": "kalshi", "id": "KXJENSENOUT-26-01MAR27"},
+  {"manifold": "jensen-out-as-nvidia-ceo", "answer": "In 2026", "source": "kalshi", "id": "KXJENSENOUT-26"}
 ]
