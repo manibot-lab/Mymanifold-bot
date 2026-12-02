@@ -1079,5 +1079,12 @@
   {"manifold": "how-high-will-btc-get-in-december-hz2qttEZLt", "answer": "Above $75,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7500000"},
   {"manifold": "how-high-will-btc-get-in-december-hz2qttEZLt", "answer": "Above $77,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-7750000"},
   {"manifold": "how-high-will-btc-get-in-december-hz2qttEZLt", "answer": "Above $80,000.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-8000000"},
-  {"manifold": "how-high-will-btc-get-in-december-hz2qttEZLt", "answer": "Above $82,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-8250000"}
+  {"manifold": "how-high-will-btc-get-in-december-hz2qttEZLt", "answer": "Above $82,500.00", "source": "kalshi", "id": "KXBTCMAXMON-BTC-26DEC31-8250000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $55,000.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-5500000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $52,500.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-5250000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $50,000.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-5000000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $57,500.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-5750000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $47,500.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-4750000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $45,000.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-4500000"},
+  {"manifold": "how-low-will-btc-get-in-december", "answer": "Below $42,500.00", "source": "kalshi", "id": "KXBTCMINMON-BTC-26DEC31-4250000"}
 ]
