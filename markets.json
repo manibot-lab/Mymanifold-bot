@@ -1042,5 +1042,8 @@
   {"manifold": "when-will-p-vs-np-be-resolved", "answer": "Before 2040", "source": "kalshi", "id": "KXPNP-32-40JAN01"},
   {"manifold": "new-zealand-vs-india", "answer": "Draw/Tie", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-TIE"},
   {"manifold": "new-zealand-vs-india", "answer": "New Zealand", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-NZ"},
-  {"manifold": "new-zealand-vs-india", "answer": "India", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-IND"}
+  {"manifold": "new-zealand-vs-india", "answer": "India", "source": "kalshi", "id": "KXTESTMATCH-26NOV261700INDNZ-IND"},
+  {"manifold": "how-many-days-will-the-government-b", "answer": "At least 1 day", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G1"},
+  {"manifold": "how-many-days-will-the-government-b", "answer": "At least 4 days", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G4"},
+  {"manifold": "how-many-days-will-the-government-b", "answer": "At least 10 days", "source": "kalshi", "id": "KXGOVTSHUTLENGTH-26DEC02-G10"}
 ]
