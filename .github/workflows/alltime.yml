@@ -1,5 +1,11 @@
 name: All-time bonuses
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      username:
+        description: Manifold username
+        required: true
+        default: Fastcar99
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -8,4 +14,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node alltime.mjs
+      - run: node alltime.mjs "${{ inputs.username }}"
