@@ -1,5 +1,7 @@
-const ID = "cNYRUGpJ14Sn0KCbm0HZRRf47OU2";
+const USERNAME = process.argv[2] ?? "Fastcar99";
 const get = async (p) => (await fetch("https://api.manifold.markets/v0" + p)).json();
+const ID = (await get(`/user/${USERNAME}`)).id;
+console.log("Analysing", USERNAME, ID);
 
 const txns = [], seen = new Set();
 for (let offset = 0; ; offset += 100) {
