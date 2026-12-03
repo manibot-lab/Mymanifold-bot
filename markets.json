@@ -1099,5 +1099,22 @@
   {"manifold": "will-the-house-impeach-trump", "answer": "Before Jan 1, 2027", "source": "kalshi", "id": "KXIMPEACH-27-JAN01"},
   {"manifold": "will-a-house-republican-vote-to-imp", "answer": "Before Jan 1, 2028", "source": "kalshi", "id": "KXGOPIMPEACHTRUMP-28-28JAN01"},
   {"manifold": "will-a-house-republican-vote-to-imp", "answer": "Before Oct 1, 2027", "source": "kalshi", "id": "KXGOPIMPEACHTRUMP-28-27OCT01"},
-  {"manifold": "will-a-house-republican-vote-to-imp", "answer": "Before Jul 1, 2027", "source": "kalshi", "id": "KXGOPIMPEACHTRUMP-28-27JUL01"}
+  {"manifold": "will-a-house-republican-vote-to-imp", "answer": "Before Jul 1, 2027", "source": "kalshi", "id": "KXGOPIMPEACHTRUMP-28-27JUL01"},
+  {"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.00"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.05 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.05"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.10 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.10"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.15 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.15"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.20 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.20"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.25 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.25"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.30 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.30"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.35 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.35"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.40 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.40"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.45 or less", "source": "kalshi_event", "id": "KXAAAGASMINM-26DEC31", "source_answer": "Below $3.45"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.55 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.55"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.60 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.60"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.65 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.65"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.70 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.70"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.80 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.80"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$3.90 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $3.90"},
+{"manifold": "what-will-the-us-average-gas-price-0dc9NcptSd", "answer": "$4.00 or more", "source": "kalshi_event", "id": "KXAAAGASMAXM-26DEC31", "source_answer": "Above $4.00"}
 ]
