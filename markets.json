@@ -1124,5 +1124,10 @@
   {"manifold": "will-alexandria-ocasiocortez-announ", "answer": "Before Apr 1, 2027", "source": "kalshi", "id": "KXAOCRUN-28-27APR01"},
   {"manifold": "will-alexandria-ocasiocortez-announ", "answer": "Before Mar 1, 2027", "source": "kalshi", "id": "KXAOCRUN-28-27MAR01"},
   {"manifold": "will-alexandria-ocasiocortez-announ", "answer": "Before Feb 1, 2027", "source": "kalshi", "id": "KXAOCRUN-28-27FEB01"},
-  {"manifold": "will-alexandria-ocasiocortez-announ", "answer": "Before Jan 1, 2027", "source": "kalshi", "id": "KXAOCRUN-28-27JAN01"}
+  {"manifold": "will-alexandria-ocasiocortez-announ", "answer": "Before Jan 1, 2027", "source": "kalshi", "id": "KXAOCRUN-28-27JAN01"},
+  {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2029", "source": "kalshi", "id": "KXMILLENNIUMALL-40-29JAN01"},
+  {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2030", "source": "kalshi", "id": "KXMILLENNIUMALL-40-30JAN01"},
+  {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2035", "source": "kalshi", "id": "KXMILLENNIUMALL-40-35JAN01"},
+  {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2040", "source": "kalshi", "id": "KXMILLENNIUMALL-40-40JAN01"},
+  {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2028", "source": "kalshi", "id": "KXMILLENNIUMALL-40-28JAN01"}
 ]
