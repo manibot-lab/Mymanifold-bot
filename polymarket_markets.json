@@ -805,5 +805,16 @@
       "Russia / Ukraine"
     ],
     "created_at": "2026-12-04T18:25:56.768692+00:00"
+  },
+  {
+    "polymarket_url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
+    "manifold_url": "https://manifold.markets/Fastcar99/will-p-vs-bqp-be-solved-by",
+    "title": "Will P vs BQP be solved by...?",
+    "answers": [
+      "December 31, 2027",
+      "March 31, 2027",
+      "December 31, 2026"
+    ],
+    "created_at": "2026-12-05T08:45:07.580592+00:00"
   }
 ]
