@@ -844,5 +844,23 @@
       "December 6 or earlier"
     ],
     "created_at": "2026-12-05T22:45:48.457356+00:00"
+  },
+  {
+    "polymarket_url": "https://polymarket.com/event/time-athlete-of-the-year-2026",
+    "manifold_url": "https://manifold.markets/Fastcar99/time-athlete-of-the-year-2026",
+    "title": "TIME Athlete of the Year 2026",
+    "answers": [
+      "Jalen Brunson",
+      "Alysa Liu",
+      "Masai Russell",
+      "Rodri",
+      "Alexander Zverev",
+      "Elena Rybakina",
+      "Kylian Mbapp\u00e9",
+      "Lamine Yamal",
+      "Kenneth Walker III",
+      "Shohei Ohtani"
+    ],
+    "created_at": "2026-12-05T22:50:54.259881+00:00"
   }
 ]
