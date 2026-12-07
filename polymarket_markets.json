@@ -888,5 +888,16 @@
       "December 31, 2026"
     ],
     "created_at": "2026-12-07T21:15:02.648450+00:00"
+  },
+  {
+    "polymarket_url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
+    "manifold_url": "https://manifold.markets/Fastcar99/bitcoins-cryptography-broken-by",
+    "title": "Bitcoin's cryptography broken by...?",
+    "answers": [
+      "December 31, 2028",
+      "December 31, 2027",
+      "June 30, 2027"
+    ],
+    "created_at": "2026-12-07T21:16:30.535981+00:00"
   }
 ]
