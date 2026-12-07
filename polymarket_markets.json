@@ -862,5 +862,18 @@
       "Shohei Ohtani"
     ],
     "created_at": "2026-12-05T22:50:54.259881+00:00"
+  },
+  {
+    "polymarket_url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
+    "manifold_url": "https://manifold.markets/Fastcar99/cloudflare-ceos-encryption-warning",
+    "title": "Cloudflare CEO's encryption warning: what was found?",
+    "answers": [
+      "Elliptic-curve weakness",
+      "RSA weakness",
+      "Implementation flaw",
+      "Post-quantum cryptography weakness",
+      "Quantum computing advance"
+    ],
+    "created_at": "2026-12-07T04:12:41.720612+00:00"
   }
 ]
