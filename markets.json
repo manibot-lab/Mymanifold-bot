@@ -1132,8 +1132,9 @@
   {"manifold": "when-will-all-millennium-prize-prob", "answer": "Before 2028", "source": "kalshi", "id": "KXMILLENNIUMALL-40-28JAN01"},
   {"manifold": "will-new-zealand-announce-a-snap-el", "source": "kalshi", "id": "KXSNAPELECTIONNZ-27JUL02"},
   {"manifold": "taylor-swift-announces-shes-pregnan", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "December 31, 2026"},
-{"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "December 31 2026", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "December 31, 2026"},
-{"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "June 30 2027", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "June 30, 2027"},
-{"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "December 31 2027", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "December 31, 2027"},
-  {"manifold": "how-will-p-vs-np-be-resolved-before-y2PNUNzCS9", "answer": "Not resolved before 2028", "source": "kalshi_event", "id": "KXPNPDIR-28", "source_answer": "Not resolved before 2028"}
+  {"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "December 31 2026", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "December 31, 2026"},
+  {"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "June 30 2027", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "June 30, 2027"},
+  {"manifold": "taylor-swift-announces-shes-pregnan-Sy8qqs9Ou9", "answer": "December 31 2027", "source": "polymarket_event", "id": "taylor-swift-pregnant-in-2025", "source_answer": "December 31, 2027"},
+  {"manifold": "how-will-p-vs-np-be-resolved-before-y2PNUNzCS9", "answer": "Not resolved before 2028", "source": "kalshi_event", "id": "KXPNPDIR-28", "source_answer": "Not resolved before 2028"},
+  {"manifold": "will-a-single-person-become-times-2", "source": "kalshi", "id": "KXPOYTYPE-26-SINGLE"}
 ]
