@@ -1156,5 +1156,13 @@
   {"manifold": "times-person-of-the-year-for-2026-5CtgpEslyQ", "answer": "Donald Trump", "source": "kalshi", "id": "KXTIME-26-DT"},
   {"manifold": "times-person-of-the-year-for-2026-5CtgpEslyQ", "answer": "AI", "source": "kalshi", "id": "KXTIME-26-AI"},
   {"manifold": "times-person-of-the-year-for-2026-5CtgpEslyQ", "answer": "Dario Amodei", "source": "kalshi", "id": "KXTIME-26-DAR"},
-  {"manifold": "times-person-of-the-year-for-2026-5CtgpEslyQ", "answer": "Pope Leo XIV", "source": "kalshi", "id": "KXTIME-26-POP"}
+  {"manifold": "times-person-of-the-year-for-2026-5CtgpEslyQ", "answer": "Pope Leo XIV", "source": "kalshi", "id": "KXTIME-26-POP"},
+  {"manifold": "times-person-of-the-decade", "answer": "Elon Musk", "source": "kalshi", "id": "KXTIMEDECADE20S-30-EMUS"},
+  {"manifold": "times-person-of-the-decade", "answer": "Volodymyr Zelenskyy", "source": "kalshi", "id": "KXTIMEDECADE20S-30-VZEL"},
+  {"manifold": "times-person-of-the-decade", "answer": "Taylor Swift", "source": "kalshi", "id": "KXTIMEDECADE20S-30-TAY"},
+  {"manifold": "times-person-of-the-decade", "answer": "Xi Jinping", "source": "kalshi", "id": "KXTIMEDECADE20S-30-XJIN"},
+  {"manifold": "times-person-of-the-decade", "answer": "Donald Trump", "source": "kalshi", "id": "KXTIMEDECADE20S-30-DON"},
+  {"manifold": "times-person-of-the-decade", "answer": "Sam Altman", "source": "kalshi", "id": "KXTIMEDECADE20S-30-SALT"},
+  {"manifold": "times-person-of-the-decade", "answer": "Jensen Huang", "source": "kalshi", "id": "KXTIMEDECADE20S-30-JHUA"},
+  {"manifold": "times-person-of-the-decade", "answer": "Dario Amodei", "source": "kalshi", "id": "KXTIMEDECADE20S-30-DAR"}
 ]
